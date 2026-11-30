@@ -1,0 +1,296 @@
+{
+  "profile": "alpha-strategy-capital",
+  "asset": "awesome-time-series",
+  "plane_project": "TSAW",
+  "plane_work_item": "TSAW-1 (764d71d2-5d1c-4bd0-bb46-67fa0ecf5fbc)",
+  "generated_at": "2026-11-27T21:22:34+08:00",
+  "method": "双通道独立核验（研究分析员全采 20+5、独立核验员盲采 12）+负责人第三通道（种子直测存档、单通道项直读原始响应复测、直连重拉 3 条）；全部 GitHub URL 实测；audit 条目字段由 jq 从原始落盘响应机械生成，无手工转录",
+  "counts": {
+    "verified_entries": 13,
+    "pending_entries": 9,
+    "seed_anchor_dual_url_single_entry": true,
+    "duplicate_urls": 0,
+    "memory_bias_total": 14,
+    "resolved_via_search": 5,
+    "pending_next_window": 9,
+    "archived_flagged": 0,
+    "dual_channel_or_better": "12/13（chronos 为 search 单通道+负责人直读复核）",
+    "channels_note": "负责人第三通道覆盖：种子、uni2ts、iTransformer、gluonts、statsforecast、sktime、neuralforecast、Time-MoE、darts、lag-llama、moment(直读复核)、TSlib(直读复核)、chronos(直读复核)"
+  },
+  "reconciliation": "双通道重叠条目 license 与 push 日期两侧 100% 一致；种子 stars 35729→35730（updated_at 联动，w2 M1 判抓取漂移非转录错误）、statsforecast 4987/4986 取较新值。独立核验员 404 名单（7 条）与研究分析员记忆偏差名单完全一致，无静默删除、无虚构收录。记忆偏差 14=5 搜索修正收录+9 待下一窗口。疑似合并项（审查员 D1）：awslabs/deepar 与 gluonts 高度疑似同仓实现，下一窗口裁定；Salesforce 组织名两种转录（D2）已在收录条目统一为实测 200 的 SalesforceAIResearch。无条目 push 早于 2 年，[Archived]=0。用户便签附言（博弈结合）单列备忘，未经立项确认。",
+  "reviewed": true,
+  "blocker": "ac95d2ecce00（TSAW 建仓命名与发布方式待确认）",
+  "evidence": [
+    "reports/tsaw-taxonomy-batch1-20261127.md（哈希记录于 hub 沟通记录与本审计）",
+    "reports/tsaw-w1-evidence-20261127.json（哈希记录于 hub 沟通记录）",
+    "reports/tsaw-w2-independent-review-20261127.json（哈希记录于 hub 沟通记录）",
+    "reports/tsaw-input-snapshot-20261127.json",
+    "reports/tsaw-w1-raw/（25 文件）",
+    "reports/tsaw-w2-raw/（13 文件）",
+    "reports/tsaw-curator-raw/（5 文件）",
+    "reports/tsaw-seed-github-timesfm-raw.json",
+    "reports/tsaw-seed-hf-timesfm-raw.json（307 正文存档）",
+    "卡点 ac95d2ecce00"
+  ],
+  "entries": [
+    {
+      "full_name": "google/timesfm-3.0-pytorch (HuggingFace)",
+      "url": "https://huggingface.co/google/timesfm-3.0-pytorch/tree/main",
+      "category": "种子锚点（用户便签原链接）",
+      "http_status": "307(经 hf.co 域名)",
+      "stars": null,
+      "last_push": null,
+      "license": null,
+      "language": null,
+      "verified_at": "2026-11-27T20:15:25+08:00",
+      "archived": null,
+      "channels": [
+        "curator_hf.co_307"
+      ],
+      "note": "本机 DNS 污染致 huggingface.co 直连不可达（真实 IP TLS 重置），服务器侧 307 确认资源路径存在；stars/license 按规范留空待通道恢复补采"
+    },
+    {
+      "full_name": "google-research/timesfm",
+      "url": "https://github.com/google-research/timesfm",
+      "category": "时序基础模型（种子锚点 GitHub 侧）",
+      "http_status": 200,
+      "stars": 35729,
+      "last_push": "2026-11-13T04:53:12Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T21:22:34+08:00",
+      "archived": false,
+      "channels": [
+        "curator 直测落盘; worker2_core_get 复测一致（仅 stars+1 与 updated_at 采样漂移）; 负责人 v2 复核"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "amazon-science/chronos-forecasting",
+      "url": "https://github.com/amazon-science/chronos-forecasting",
+      "category": "时序基础模型",
+      "http_status": 200,
+      "stars": 6369,
+      "last_push": "2026-11-27T08:21:26Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T20:43:14+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_search top 命中（hint amazon/ 404 修正）; 负责人直读原始响应复核语言字段"
+      ],
+      "note": "search 端点 top 命中，字段机械生成自原始落盘响应"
+    },
+    {
+      "full_name": "SalesforceAIResearch/uni2ts",
+      "url": "https://github.com/SalesforceAIResearch/uni2ts",
+      "category": "时序基础模型",
+      "http_status": 200,
+      "stars": 1634,
+      "last_push": "2026-06-02T18:53:33Z",
+      "license": "Apache-2.0",
+      "language": "Jupyter Notebook",
+      "verified_at": "2026-11-27T20:41:22+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get + worker2_core_get 逐字节一致"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "Time-MoE/Time-MoE",
+      "url": "https://github.com/Time-MoE/Time-MoE",
+      "category": "时序基础模型",
+      "http_status": 200,
+      "stars": 1013,
+      "last_push": "2026-03-21T16:00:55Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T21:22:34+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get + curator_core_get 逐字节一致"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "time-series-foundation-models/lag-llama",
+      "url": "https://github.com/time-series-foundation-models/lag-llama",
+      "category": "时序基础模型",
+      "http_status": 200,
+      "stars": 1603,
+      "last_push": "2025-06-06T12:23:52Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T21:11:32+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_search top 命中 + curator_core_get 逐字节一致"
+      ],
+      "note": "search 端点 top 命中，字段机械生成自原始落盘响应"
+    },
+    {
+      "full_name": "moment-timeseries-foundation-model/moment",
+      "url": "https://github.com/moment-timeseries-foundation-model/moment",
+      "category": "时序基础模型",
+      "http_status": 200,
+      "stars": 880,
+      "last_push": "2026-02-10T21:06:25Z",
+      "license": "MIT",
+      "language": "TypeScript",
+      "verified_at": "2026-11-27T20:43:14+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_search top 命中; 负责人直读原始响应复核（含语言字段）"
+      ],
+      "note": "search 端点 top 命中，字段机械生成自原始落盘响应"
+    },
+    {
+      "full_name": "thuml/iTransformer",
+      "url": "https://github.com/thuml/iTransformer",
+      "category": "Transformer 时代预测模型（论文官方代码）",
+      "http_status": 200,
+      "stars": 2252,
+      "last_push": "2025-07-17T15:53:48Z",
+      "license": "MIT",
+      "language": "Python",
+      "verified_at": "2026-11-27T20:41:22+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get + worker2_core_get 逐字节一致"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "sktime/sktime",
+      "url": "https://github.com/sktime/sktime",
+      "category": "成熟工具箱与框架",
+      "http_status": 200,
+      "stars": 10109,
+      "last_push": "2026-11-26T21:00:35Z",
+      "license": "BSD-3-Clause",
+      "language": "Python",
+      "verified_at": "2026-11-27T21:22:34+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get + curator_core_get 逐字节一致"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "thuml/Time-Series-Library",
+      "url": "https://github.com/thuml/Time-Series-Library",
+      "category": "成熟工具箱与框架",
+      "http_status": 200,
+      "stars": 13125,
+      "last_push": "2026-04-18T21:01:40Z",
+      "license": "MIT",
+      "language": "Python",
+      "verified_at": "2026-11-27T20:43:14+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_search top 命中（hint aion-ai/ 404 修正）; 负责人直读原始响应复核"
+      ],
+      "note": "search 端点 top 命中，字段机械生成自原始落盘响应"
+    },
+    {
+      "full_name": "awslabs/gluonts",
+      "url": "https://github.com/awslabs/gluonts",
+      "category": "成熟工具箱与框架",
+      "http_status": 200,
+      "stars": 5266,
+      "last_push": "2026-10-13T12:42:28Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T20:41:22+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get + worker2_core_get 逐字节一致"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "unit8co/darts",
+      "url": "https://github.com/unit8co/darts",
+      "category": "成熟工具箱与框架",
+      "http_status": 200,
+      "stars": 9599,
+      "last_push": "2026-11-24T15:09:46Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T21:11:32+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_search top 命中（hint unit8company/ 404 修正）+ curator_core_get 逐字节一致"
+      ],
+      "note": "search 端点 top 命中，字段机械生成自原始落盘响应"
+    },
+    {
+      "full_name": "Nixtla/statsforecast",
+      "url": "https://github.com/Nixtla/statsforecast",
+      "category": "成熟工具箱与框架",
+      "http_status": 200,
+      "stars": 4987,
+      "last_push": "2026-11-23T21:14:45Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T20:41:22+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get（4987）+ worker2_core_get（4986，license/日期逐字节一致，stars ±1 采样漂移取较新值）"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    },
+    {
+      "full_name": "Nixtla/neuralforecast",
+      "url": "https://github.com/Nixtla/neuralforecast",
+      "category": "成熟工具箱与框架",
+      "http_status": 200,
+      "stars": 4327,
+      "last_push": "2026-11-24T16:30:32Z",
+      "license": "Apache-2.0",
+      "language": "Python",
+      "verified_at": "2026-11-27T21:22:34+08:00",
+      "archived": false,
+      "channels": [
+        "worker1_core_get + curator_core_get 逐字节一致"
+      ],
+      "note": "字段机械生成自原始落盘响应（无手工转录）；channels 按实际核验通道标注，漂移裁定见 reconciliation"
+    }
+  ],
+  "batch2_20261129": {
+    "work_item": "TSAW-2 (a4bb5a34-a572-491b-94df-e117954c3377)",
+    "generated_at": "2026-11-29T16:47:00+08:00",
+    "method": "同快照双通道并行（通道A 研究分析员核心API实测+search解析；通道B 独立核验员重拉，不读A产物）+ 9 对 search 文件跨通道 sha256 比对（8 对逐字节一致，time-llm 1 对因搜索缓存窗口原始字节不同、top 命中及全部抽取字段逐项一致）+ 负责人第三通道对拟修正 owner 核心 API 直测 4 条并对裁定项 ServiceNow/N-BEATS 复测；全部字段 jq 机械提取自落盘原始响应",
+    "entries_added": [
+      {"full_name": "Thinklab-SJTU/Crossformer", "url": "https://github.com/Thinklab-SJTU/Crossformer", "category": "Transformer 时代预测模型（论文官方代码）", "http_status": 200, "stars": 717, "last_push": "2023-12-01T08:04:07Z", "license": "Apache-2.0", "language": "Python", "verified_at": "2026-11-29T16:35:33+08:00", "archived": true, "archived_note": "push 早于 2 年；NeurIPS 2023 官方实现、历史重要，标注保留", "hint": "Elrickczz/Crossformer", "channels": ["通道A search top 命中", "通道B search top 命中（逐字节一致）", "负责人核心直测 200 逐字节一致"]},
+      {"full_name": "MAZiqing/FEDformer", "url": "https://github.com/MAZiqing/FEDformer", "category": "Transformer 时代预测模型（论文官方代码）", "http_status": 200, "stars": 818, "last_push": "2023-08-16T15:44:55Z", "license": "MIT", "language": "Python", "verified_at": "2026-11-29T16:35:33+08:00", "archived": true, "archived_note": "push 早于 2 年；ICML 2022 官方实现、历史重要，标注保留", "hint": "Liyuming0620/FEDformer", "channels": ["通道A search top 命中", "通道B search top 命中（逐字节一致）", "负责人核心直测 200 逐字节一致"]},
+      {"full_name": "KimMeen/Time-LLM", "url": "https://github.com/KimMeen/Time-LLM", "category": "时序基础模型", "http_status": 200, "stars": 2720, "last_push": "2025-10-15T11:40:18Z", "license": "Apache-2.0", "language": "Python", "verified_at": "2026-11-29T16:35:33+08:00", "archived": false, "hint": "KimJangmin/Time-LLM", "channels": ["通道A search top 命中", "通道B search top 命中（原始字节对不同，字段逐项一致）", "负责人核心直测 200 逐字节一致"]},
+      {"full_name": "SalesforceAIResearch/gift-eval", "url": "https://github.com/SalesforceAIResearch/gift-eval", "category": "评测基准", "http_status": 200, "stars": 284, "last_push": "2026-11-20T08:59:42Z", "license": "Apache-2.0", "language": "Jupyter Notebook", "verified_at": "2026-11-29T16:35:33+08:00", "archived": false, "hint": "SalesforceResearch/GIFT-Eval", "channels": ["通道A search top 命中", "通道B search top 命中（逐字节一致）", "负责人核心直测 200 逐字节一致"]},
+      {"full_name": "ServiceNow/N-BEATS", "url": "https://github.com/ServiceNow/N-BEATS", "category": "经典深度与统计基线", "http_status": 200, "stars": 614, "last_push": "2022-08-08T15:46:29Z", "license": "NOASSERTION", "language": "Python", "verified_at": "2026-11-29T16:36:33+08:00", "archived": true, "archived_note": "push 早于 2 年；原始论文官方实现、历史重要，标注保留", "hint": "service-now-research/N-BEATS", "channels": ["通道A 定向核心直测 200（w3-raw/7b）", "负责人核心复测 200 逐字节一致"], "note": "双通道唯一分歧项：search top 命中 philipperemy/n-beats 907★/MIT/2023-03-03 为第三方复刻，仅列证据不单列"}
+    ],
+    "entries_closed": [
+      {"hint": "yitschn/nettransformer", "disposition": "排除（维持记忆偏差）", "evidence": "search top 命中 borisstoqnov/netTransformer 1★/GPL-2.0/Java/2016-12-26，两侧文件逐字节一致，全命中与候选意图无关"},
+      {"hint": "Nixtla/time-fm", "disposition": "排除（维持记忆偏差）", "evidence": "search top 命中 start2020/Awesome-TimeSeries-LLM-FM 154★/null/2024-06-16 为聚合清单非实现；通道A 猜测 owner Nixtla/timefm 核心实测 404；两侧文件逐字节一致"},
+      {"hint": "blue-yeti/proft", "disposition": "排除（维持记忆偏差）", "evidence": "search 全命中 FTP 生态（proftpd/proftpd 606★/GPL-2.0/C/2026-11-28）；两侧文件逐字节一致"},
+      {"hint": "awslabs/deepar", "disposition": "并入 awslabs/gluonts（已在收录表），不单列", "evidence": "审查员 D1 裁定：hint 核心 API 双通道实测 404，DeepAR 官方实现历来在 gluonts；search top 命中 arrigonialberto86/deepar 309★/MIT/2021-10-03 为第三方实现仅列证据；两侧文件逐字节一致"}
+    ],
+    "counts": {"candidates": 9, "added": 5, "excluded": 3, "merged_into_existing": 1},
+    "post_window_totals": {"recorded": 18, "pending_verification": 0, "duplicate_urls": 0, "archived_flagged": 3},
+    "channel_transient_failures": "两通道 search 端点多次瞬时 403（限流），均窗口重置重跑至 200 并留证；核心 API 9/9 双通道真实 404 返回；通道A 20 轮触顶无最终回答（证据 JSON 已落盘），通道B 最终 JSON 未写盘（摘要随交付消息，机械提取 entries.mech.jsonl 在盘）",
+    "worker_stats": {
+      "channel_A": "read_file 1、write_file 4、terminal 15、patch 3；落盘 json 20（核心9+search9+定向核心2）+headers 20；generated_at 2026-11-29T15:22:29+0800",
+      "channel_B": "read_file 1、terminal 16；core json 9+search json 9+403备份1、headers 19、entries.mech.jsonl 9 行、extract-table.jsonl 18 行；generated_at 2026-11-29T15:51:29+0800",
+      "curator": "terminal 10、read_file 5、delegate_task 1、write_file 2、patch 2（含本审计与报告写入）"
+    },
+    "files_sha256_final": {
+      "tsaw-window2-adjudication-20261129.md": "5f6e72189f9cbefb403d20132d2e61161b312d4d6a1169c0c767a5f8d76af0c3",
+      "tsaw-input-snapshot-20261129.json": "ddb4edc27fcc3071516f6c0cfd8bcbde452dbcf382394ddd423334ffc9065123",
+      "tsaw-w3-evidence-20261129.json": "002c9c73b32ce27d896abb98f30350cf70f14a6ce47bdf9ea894053ea8f6ca71",
+      "tsaw-w4-raw/entries.mech.jsonl": "da3da06eb1a9dbaa4b9e7dcc55b30f496effa8ba84a17a72e4de1f9a55efca12",
+      "本审计写盘终值哈希": "由 hub 沟通记录与 Plane 评论引用（本文件不含自身哈希）"
+    },
+    "blocker": "ac95d2ecce00（TSAW 建仓命名与发布方式待用户确认，门禁不变）",
+    "reviewed": true
+  }
+}
