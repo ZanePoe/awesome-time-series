@@ -263,20 +263,134 @@
     "generated_at": "2026-11-29T16:47:00+08:00",
     "method": "同快照双通道并行（通道A 研究分析员核心API实测+search解析；通道B 独立核验员重拉，不读A产物）+ 9 对 search 文件跨通道 sha256 比对（8 对逐字节一致，time-llm 1 对因搜索缓存窗口原始字节不同、top 命中及全部抽取字段逐项一致）+ 负责人第三通道对拟修正 owner 核心 API 直测 4 条并对裁定项 ServiceNow/N-BEATS 复测；全部字段 jq 机械提取自落盘原始响应",
     "entries_added": [
-      {"full_name": "Thinklab-SJTU/Crossformer", "url": "https://github.com/Thinklab-SJTU/Crossformer", "category": "Transformer 时代预测模型（论文官方代码）", "http_status": 200, "stars": 717, "last_push": "2023-12-01T08:04:07Z", "license": "Apache-2.0", "language": "Python", "verified_at": "2026-11-29T16:35:33+08:00", "archived": true, "archived_note": "push 早于 2 年；NeurIPS 2023 官方实现、历史重要，标注保留", "hint": "Elrickczz/Crossformer", "channels": ["通道A search top 命中", "通道B search top 命中（逐字节一致）", "负责人核心直测 200 逐字节一致"]},
-      {"full_name": "MAZiqing/FEDformer", "url": "https://github.com/MAZiqing/FEDformer", "category": "Transformer 时代预测模型（论文官方代码）", "http_status": 200, "stars": 818, "last_push": "2023-08-16T15:44:55Z", "license": "MIT", "language": "Python", "verified_at": "2026-11-29T16:35:33+08:00", "archived": true, "archived_note": "push 早于 2 年；ICML 2022 官方实现、历史重要，标注保留", "hint": "Liyuming0620/FEDformer", "channels": ["通道A search top 命中", "通道B search top 命中（逐字节一致）", "负责人核心直测 200 逐字节一致"]},
-      {"full_name": "KimMeen/Time-LLM", "url": "https://github.com/KimMeen/Time-LLM", "category": "时序基础模型", "http_status": 200, "stars": 2720, "last_push": "2025-10-15T11:40:18Z", "license": "Apache-2.0", "language": "Python", "verified_at": "2026-11-29T16:35:33+08:00", "archived": false, "hint": "KimJangmin/Time-LLM", "channels": ["通道A search top 命中", "通道B search top 命中（原始字节对不同，字段逐项一致）", "负责人核心直测 200 逐字节一致"]},
-      {"full_name": "SalesforceAIResearch/gift-eval", "url": "https://github.com/SalesforceAIResearch/gift-eval", "category": "评测基准", "http_status": 200, "stars": 284, "last_push": "2026-11-20T08:59:42Z", "license": "Apache-2.0", "language": "Jupyter Notebook", "verified_at": "2026-11-29T16:35:33+08:00", "archived": false, "hint": "SalesforceResearch/GIFT-Eval", "channels": ["通道A search top 命中", "通道B search top 命中（逐字节一致）", "负责人核心直测 200 逐字节一致"]},
-      {"full_name": "ServiceNow/N-BEATS", "url": "https://github.com/ServiceNow/N-BEATS", "category": "经典深度与统计基线", "http_status": 200, "stars": 614, "last_push": "2022-08-08T15:46:29Z", "license": "NOASSERTION", "language": "Python", "verified_at": "2026-11-29T16:36:33+08:00", "archived": true, "archived_note": "push 早于 2 年；原始论文官方实现、历史重要，标注保留", "hint": "service-now-research/N-BEATS", "channels": ["通道A 定向核心直测 200（w3-raw/7b）", "负责人核心复测 200 逐字节一致"], "note": "双通道唯一分歧项：search top 命中 philipperemy/n-beats 907★/MIT/2023-03-03 为第三方复刻，仅列证据不单列"}
+      {
+        "full_name": "Thinklab-SJTU/Crossformer",
+        "url": "https://github.com/Thinklab-SJTU/Crossformer",
+        "category": "Transformer 时代预测模型（论文官方代码）",
+        "http_status": 200,
+        "stars": 717,
+        "last_push": "2023-12-01T08:04:07Z",
+        "license": "Apache-2.0",
+        "language": "Python",
+        "verified_at": "2026-11-29T16:35:33+08:00",
+        "archived": true,
+        "archived_note": "push 早于 2 年；NeurIPS 2023 官方实现、历史重要，标注保留",
+        "hint": "Elrickczz/Crossformer",
+        "channels": [
+          "通道A search top 命中",
+          "通道B search top 命中（逐字节一致）",
+          "负责人核心直测 200 逐字节一致"
+        ]
+      },
+      {
+        "full_name": "MAZiqing/FEDformer",
+        "url": "https://github.com/MAZiqing/FEDformer",
+        "category": "Transformer 时代预测模型（论文官方代码）",
+        "http_status": 200,
+        "stars": 818,
+        "last_push": "2023-08-16T15:44:55Z",
+        "license": "MIT",
+        "language": "Python",
+        "verified_at": "2026-11-29T16:35:33+08:00",
+        "archived": true,
+        "archived_note": "push 早于 2 年；ICML 2022 官方实现、历史重要，标注保留",
+        "hint": "Liyuming0620/FEDformer",
+        "channels": [
+          "通道A search top 命中",
+          "通道B search top 命中（逐字节一致）",
+          "负责人核心直测 200 逐字节一致"
+        ]
+      },
+      {
+        "full_name": "KimMeen/Time-LLM",
+        "url": "https://github.com/KimMeen/Time-LLM",
+        "category": "时序基础模型",
+        "http_status": 200,
+        "stars": 2720,
+        "last_push": "2025-10-15T11:40:18Z",
+        "license": "Apache-2.0",
+        "language": "Python",
+        "verified_at": "2026-11-29T16:35:33+08:00",
+        "archived": false,
+        "hint": "KimJangmin/Time-LLM",
+        "channels": [
+          "通道A search top 命中",
+          "通道B search top 命中（原始字节对不同，字段逐项一致）",
+          "负责人核心直测 200 逐字节一致"
+        ]
+      },
+      {
+        "full_name": "SalesforceAIResearch/gift-eval",
+        "url": "https://github.com/SalesforceAIResearch/gift-eval",
+        "category": "评测基准",
+        "http_status": 200,
+        "stars": 284,
+        "last_push": "2026-11-20T08:59:42Z",
+        "license": "Apache-2.0",
+        "language": "Jupyter Notebook",
+        "verified_at": "2026-11-29T16:35:33+08:00",
+        "archived": false,
+        "hint": "SalesforceResearch/GIFT-Eval",
+        "channels": [
+          "通道A search top 命中",
+          "通道B search top 命中（逐字节一致）",
+          "负责人核心直测 200 逐字节一致"
+        ]
+      },
+      {
+        "full_name": "ServiceNow/N-BEATS",
+        "url": "https://github.com/ServiceNow/N-BEATS",
+        "category": "经典深度与统计基线",
+        "http_status": 200,
+        "stars": 614,
+        "last_push": "2022-08-08T15:46:29Z",
+        "license": "NOASSERTION",
+        "language": "Python",
+        "verified_at": "2026-11-29T16:36:33+08:00",
+        "archived": true,
+        "archived_note": "push 早于 2 年；原始论文官方实现、历史重要，标注保留",
+        "hint": "service-now-research/N-BEATS",
+        "channels": [
+          "通道A 定向核心直测 200（w3-raw/7b）",
+          "负责人核心复测 200 逐字节一致"
+        ],
+        "note": "双通道唯一分歧项：search top 命中 philipperemy/n-beats 907★/MIT/2023-03-03 为第三方复刻，仅列证据不单列"
+      }
     ],
     "entries_closed": [
-      {"hint": "yitschn/nettransformer", "disposition": "排除（维持记忆偏差）", "evidence": "search top 命中 borisstoqnov/netTransformer 1★/GPL-2.0/Java/2016-12-26，两侧文件逐字节一致，全命中与候选意图无关"},
-      {"hint": "Nixtla/time-fm", "disposition": "排除（维持记忆偏差）", "evidence": "search top 命中 start2020/Awesome-TimeSeries-LLM-FM 154★/null/2024-06-16 为聚合清单非实现；通道A 猜测 owner Nixtla/timefm 核心实测 404；两侧文件逐字节一致"},
-      {"hint": "blue-yeti/proft", "disposition": "排除（维持记忆偏差）", "evidence": "search 全命中 FTP 生态（proftpd/proftpd 606★/GPL-2.0/C/2026-11-28）；两侧文件逐字节一致"},
-      {"hint": "awslabs/deepar", "disposition": "并入 awslabs/gluonts（已在收录表），不单列", "evidence": "审查员 D1 裁定：hint 核心 API 双通道实测 404，DeepAR 官方实现历来在 gluonts；search top 命中 arrigonialberto86/deepar 309★/MIT/2021-10-03 为第三方实现仅列证据；两侧文件逐字节一致"}
+      {
+        "hint": "yitschn/nettransformer",
+        "disposition": "排除（维持记忆偏差）",
+        "evidence": "search top 命中 borisstoqnov/netTransformer 1★/GPL-2.0/Java/2016-12-26，两侧文件逐字节一致，全命中与候选意图无关"
+      },
+      {
+        "hint": "Nixtla/time-fm",
+        "disposition": "排除（维持记忆偏差）",
+        "evidence": "search top 命中 start2020/Awesome-TimeSeries-LLM-FM 154★/null/2024-06-16 为聚合清单非实现；通道A 猜测 owner Nixtla/timefm 核心实测 404；两侧文件逐字节一致"
+      },
+      {
+        "hint": "blue-yeti/proft",
+        "disposition": "排除（维持记忆偏差）",
+        "evidence": "search 全命中 FTP 生态（proftpd/proftpd 606★/GPL-2.0/C/2026-11-28）；两侧文件逐字节一致"
+      },
+      {
+        "hint": "awslabs/deepar",
+        "disposition": "并入 awslabs/gluonts（已在收录表），不单列",
+        "evidence": "审查员 D1 裁定：hint 核心 API 双通道实测 404，DeepAR 官方实现历来在 gluonts；search top 命中 arrigonialberto86/deepar 309★/MIT/2021-10-03 为第三方实现仅列证据；两侧文件逐字节一致"
+      }
     ],
-    "counts": {"candidates": 9, "added": 5, "excluded": 3, "merged_into_existing": 1},
-    "post_window_totals": {"recorded": 18, "pending_verification": 0, "duplicate_urls": 0, "archived_flagged": 3},
+    "counts": {
+      "candidates": 9,
+      "added": 5,
+      "excluded": 3,
+      "merged_into_existing": 1
+    },
+    "post_window_totals": {
+      "recorded": 18,
+      "pending_verification": 0,
+      "duplicate_urls": 0,
+      "archived_flagged": 3
+    },
     "channel_transient_failures": "两通道 search 端点多次瞬时 403（限流），均窗口重置重跑至 200 并留证；核心 API 9/9 双通道真实 404 返回；通道A 20 轮触顶无最终回答（证据 JSON 已落盘），通道B 最终 JSON 未写盘（摘要随交付消息，机械提取 entries.mech.jsonl 在盘）",
     "worker_stats": {
       "channel_A": "read_file 1、write_file 4、terminal 15、patch 3；落盘 json 20（核心9+search9+定向核心2）+headers 20；generated_at 2026-11-29T15:22:29+0800",
@@ -292,5 +406,189 @@
     },
     "blocker": "ac95d2ecce00（TSAW 建仓命名与发布方式待用户确认，门禁不变）",
     "reviewed": true
+  },
+  "patrol_20261203": {
+    "generated_at": "2026-12-03T14:05:43+0800",
+    "method": "负责人脚本化巡检：GitHub 核心 API 匿名逐仓直测（api.github.com/repos/<full_name>），原始响应逐仓落盘 reports/tsaw-patrol-20261203-raw/（19 文件）；README 星标/push 字段按 raw 响应机械替换。",
+    "coverage": {
+      "github_entries": 18,
+      "http_200": 18,
+      "dead_links": 0,
+      "renames": 0,
+      "license_changes": 0
+    },
+    "github_api_core_remaining_after_batch": 55,
+    "entries_recheck": [
+      {
+        "full_name": "google-research/timesfm",
+        "recorded_stars": 35729,
+        "live_stars": 35945,
+        "recorded_last_push": "2026-11-13T04:53:12Z",
+        "live_pushed_at": "2026-11-13T04:53:12Z",
+        "github_archived_flag": false,
+        "raw_sha256": "af1f40a5e89be66a1fce07fa0df4f583408965b15d5d801671de01defcfbdbd0"
+      },
+      {
+        "full_name": "amazon-science/chronos-forecasting",
+        "recorded_stars": 6369,
+        "live_stars": 6392,
+        "recorded_last_push": "2026-11-27T08:21:26Z",
+        "live_pushed_at": "2026-11-30T15:20:13Z",
+        "github_archived_flag": false,
+        "raw_sha256": "fa5c4d97cf492908dada93545d5a204a9efb08e01f37288224915269ad6043f4"
+      },
+      {
+        "full_name": "SalesforceAIResearch/uni2ts",
+        "recorded_stars": 1634,
+        "live_stars": 1635,
+        "recorded_last_push": "2026-06-02T18:53:33Z",
+        "live_pushed_at": "2026-06-02T18:53:33Z",
+        "github_archived_flag": false,
+        "raw_sha256": "fb7be4a898947883b3e91ff834e38af10009f03e2381bde2d416be967c36c4e7"
+      },
+      {
+        "full_name": "Time-MoE/Time-MoE",
+        "recorded_stars": 1013,
+        "live_stars": 1013,
+        "recorded_last_push": "2026-03-21T16:00:55Z",
+        "live_pushed_at": "2026-03-21T16:00:55Z",
+        "github_archived_flag": false,
+        "raw_sha256": "cbbf60e0aed88c0b2cf69e1fb2f799ccc26f8aed48412db6a644db0b157662bd"
+      },
+      {
+        "full_name": "time-series-foundation-models/lag-llama",
+        "recorded_stars": 1603,
+        "live_stars": 1605,
+        "recorded_last_push": "2025-06-06T12:23:52Z",
+        "live_pushed_at": "2025-06-06T12:23:52Z",
+        "github_archived_flag": false,
+        "raw_sha256": "f3645f0646e1c65f447699c30c08194318a8198f4ca379788e1af908d559f837"
+      },
+      {
+        "full_name": "moment-timeseries-foundation-model/moment",
+        "recorded_stars": 880,
+        "live_stars": 886,
+        "recorded_last_push": "2026-02-10T21:06:25Z",
+        "live_pushed_at": "2026-02-10T21:06:25Z",
+        "github_archived_flag": false,
+        "raw_sha256": "90be4647e6b394c3fa4d849a68a7cc97b0e2f71fff632595b0e84964d95f6103"
+      },
+      {
+        "full_name": "thuml/iTransformer",
+        "recorded_stars": 2252,
+        "live_stars": 2255,
+        "recorded_last_push": "2025-07-17T15:53:48Z",
+        "live_pushed_at": "2025-07-17T15:53:48Z",
+        "github_archived_flag": false,
+        "raw_sha256": "1d9f54f3721cc7bb536aac2227ecdb54ee38aa174edad898055caa37e363bf35"
+      },
+      {
+        "full_name": "sktime/sktime",
+        "recorded_stars": 10109,
+        "live_stars": 10114,
+        "recorded_last_push": "2026-11-26T21:00:35Z",
+        "live_pushed_at": "2026-12-02T09:11:23Z",
+        "github_archived_flag": false,
+        "raw_sha256": "f853bcb2696b9561716d124380405244787cd4af077fa362a70abcb905c9f23a"
+      },
+      {
+        "full_name": "thuml/Time-Series-Library",
+        "recorded_stars": 13125,
+        "live_stars": 13145,
+        "recorded_last_push": "2026-04-18T21:01:40Z",
+        "live_pushed_at": "2026-04-18T21:01:40Z",
+        "github_archived_flag": false,
+        "raw_sha256": "76f8f780e56c2e7e67d8353872cd8528034b703d030b10b987d45160c9393a55"
+      },
+      {
+        "full_name": "awslabs/gluonts",
+        "recorded_stars": 5266,
+        "live_stars": 5268,
+        "recorded_last_push": "2026-10-13T12:42:28Z",
+        "live_pushed_at": "2026-10-13T12:42:28Z",
+        "github_archived_flag": false,
+        "raw_sha256": "7dc6fe41128ef2c1a95751d29eaccf73aea054a1c2919ea90d344f248166ab92"
+      },
+      {
+        "full_name": "unit8co/darts",
+        "recorded_stars": 9599,
+        "live_stars": 9612,
+        "recorded_last_push": "2026-11-24T15:09:46Z",
+        "live_pushed_at": "2026-11-24T15:09:46Z",
+        "github_archived_flag": false,
+        "raw_sha256": "d90270c2cd65b989910c67c90d3f53a41a5dd898eff335b3857708385b4b2ea0"
+      },
+      {
+        "full_name": "Nixtla/statsforecast",
+        "recorded_stars": 4987,
+        "live_stars": 5004,
+        "recorded_last_push": "2026-11-23T21:14:45Z",
+        "live_pushed_at": "2026-11-23T21:14:45Z",
+        "github_archived_flag": false,
+        "raw_sha256": "9338d54801a57e5b7f8d1c28f9108cbd14172f3708d9174dc4ce1184a4c52803"
+      },
+      {
+        "full_name": "Nixtla/neuralforecast",
+        "recorded_stars": 4327,
+        "live_stars": 4332,
+        "recorded_last_push": "2026-11-24T16:30:32Z",
+        "live_pushed_at": "2026-12-02T21:01:47Z",
+        "github_archived_flag": false,
+        "raw_sha256": "1f82b4b8fd2c52edfebbefc0146eac994f24a9b39e33313ac778ce063f8a2186"
+      },
+      {
+        "full_name": "Thinklab-SJTU/Crossformer",
+        "recorded_stars": 717,
+        "live_stars": 717,
+        "recorded_last_push": "2023-12-01T08:04:07Z",
+        "live_pushed_at": "2023-12-01T08:04:07Z",
+        "github_archived_flag": false,
+        "raw_sha256": "612f6105335f10e2b87f102696412dcfdeecd27cd0c54cec20872ed40c021e2c"
+      },
+      {
+        "full_name": "MAZiqing/FEDformer",
+        "recorded_stars": 818,
+        "live_stars": 818,
+        "recorded_last_push": "2023-08-16T15:44:55Z",
+        "live_pushed_at": "2023-08-16T15:44:55Z",
+        "github_archived_flag": false,
+        "raw_sha256": "7e5699191c4ea6ad5815ca09b2b4a79889bee01984228e5139c41e3718ec5dab"
+      },
+      {
+        "full_name": "KimMeen/Time-LLM",
+        "recorded_stars": 2720,
+        "live_stars": 2724,
+        "recorded_last_push": "2025-10-15T11:40:18Z",
+        "live_pushed_at": "2025-10-15T11:40:18Z",
+        "github_archived_flag": false,
+        "raw_sha256": "7a5bea256659086339f36471f6e9ee67eb43476e1ab62d3957677462ba28c4f0"
+      },
+      {
+        "full_name": "SalesforceAIResearch/gift-eval",
+        "recorded_stars": 284,
+        "live_stars": 286,
+        "recorded_last_push": "2026-11-20T08:59:42Z",
+        "live_pushed_at": "2026-12-02T03:00:05Z",
+        "github_archived_flag": false,
+        "raw_sha256": "366f3217066a3fdd2fca48a0e919b2b40f746abfa26512c45a55e2b2e698a461"
+      },
+      {
+        "full_name": "ServiceNow/N-BEATS",
+        "recorded_stars": 614,
+        "live_stars": 614,
+        "recorded_last_push": "2022-08-08T15:46:29Z",
+        "live_pushed_at": "2022-08-08T15:46:29Z",
+        "github_archived_flag": false,
+        "raw_sha256": "d17b1dea9934de59b6b7e6f673629c1e94a80bd0f2ad7a9cd5f262d711097644"
+      }
+    ],
+    "archive_semantics_note": "本 audit 的 archived 字段沿用 README 口径（最近 push 早于 2024-11-29 即 true）；GitHub 原生 archived 布尔位在 FEDformer/Crossformer/N-BEATS 三仓当前为 false，不构成 README [Archived] 标注的反证。",
+    "hf_entry_recheck": {
+      "url": "https://huggingface.co/google/timesfm-3.0-pytorch",
+      "direct_status": "unreachable-from-host (DNS poisoning: huggingface.co -> 173.252.88.67/2001::c710:9c26, TCP timeout; no 4xx)",
+      "mirror_status": "verified via https://hf-mirror.com/api/models/google/timesfm-3.0-pytorch (public; pipeline_tag=time-series-forecasting; downloads=324815; license:other)",
+      "mirror_snapshot_sha256_file": "reports/tsaw-patrol-20261203-raw/hf-timesfm-mirror.json",
+      "verdict": "keep (alive via mirror-verified model id; direct channel failure recorded as host-side network condition)"
+    }
   }
 }
