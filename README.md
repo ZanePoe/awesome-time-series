@@ -3,6 +3,7 @@
 > 时间序列模型开源资源合集（v1，整合批次 1 与 2026-11-29 窗口 2 裁定，共 **18 条已核验收录 · 0 待核验**）。
 > stars/语言/许可/push 日期均逐字核验自 GitHub REST API 实测响应（详见 [`data/catalog-audit.json`](data/catalog-audit.json)）；`[Archived]` = 最近 push 早于 2024-11-29（超过 2 年）。本清单采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
 
+🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 ## Contents
 
 - [时序基础模型](#时序基础模型)
