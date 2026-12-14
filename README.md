@@ -1,7 +1,7 @@
 # Awesome Time Series [![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
-> 时间序列模型开源资源合集（v1，整合批次 1 与 2026-11-29 窗口 2 裁定，共 **18 条已核验收录 · 0 待核验**）。
-> stars/语言/许可/push 日期均逐字核验自 GitHub REST API 实测响应（详见 [`data/catalog-audit.json`](data/catalog-audit.json)）；`[Archived]` = 最近 push 早于 2024-11-29（超过 2 年）。本清单采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
+> 时间序列模型开源资源合集：时序基础模型、Transformer 时代预测模型、经典深度与统计基线、成熟工具箱与框架、评测基准及探索备忘。
+> `[Archived]` = 长期无更新。本清单采用 CC0-1.0 发布，各收录仓库遵循其自身开源协议。
 
 🌐 **简体中文** · [English](locales/en/README.md) · [Español](locales/es/README.md) · [Français](locales/fr/README.md) · [हिन्दी](locales/hi/README.md)
 ## Contents
@@ -11,9 +11,7 @@
 - [经典深度与统计基线](#经典深度与统计基线)
 - [成熟工具箱与框架](#成熟工具箱与框架)
 - [评测基准](#评测基准)
-- [记忆偏差修正与已关闭候选](#记忆偏差修正与已关闭候选)
 - [探索备忘](#探索备忘)
-- [核验说明](#核验说明)
 
 ## 时序基础模型
 
@@ -49,34 +47,6 @@
 
 - [SalesforceAIResearch/gift-eval](https://github.com/SalesforceAIResearch/gift-eval) — GIFT-Eval：Salesforce AI Research 通用时序预测评测基准官方仓库（窗口 2 核验收录，已修正原 hint `SalesforceResearch/` 偏差） — ⭐ 286 · `Jupyter Notebook` · `Apache-2.0` · push 2026-12-02
 
-## 记忆偏差修正与已关闭候选
-
-以下条目经两轮（2026-11-27 批次 1 与 2026-11-29 窗口 2）双通道独立核验与核心 API 实测，已全部完成解析或排除关闭（当前待核验 = 0）：
-
-| 原记忆 hint | 处置结果 | 实测规范仓库 / 说明 |
-| --- | --- | --- |
-| `amazon/chronos-forecasting` | 已修正并收录 | `amazon-science/chronos-forecasting` |
-| `TimeSeriesFoundation/Lag-Llama` | 已修正并收录 | `time-series-foundation-models/lag-llama` |
-| `Gemma?/moment` | 已修正并收录 | `moment-timeseries-foundation-model/moment` |
-| `aion-ai/TSlib` | 已修正并收录 | `thuml/Time-Series-Library` |
-| `unit8company/darts` | 已修正并收录 | `unit8co/darts` |
-| `KimJangmin/Time-LLM` | 已修正并收录 | `KimMeen/Time-LLM`（窗口 2） |
-| `Elrickczz/Crossformer` | 已修正并收录 | `Thinklab-SJTU/Crossformer`（窗口 2） |
-| `Liyuming0620/FEDformer` | 已修正并收录 | `MAZiqing/FEDformer`（窗口 2） |
-| `service-now-research/N-BEATS` | 已修正并收录 | `ServiceNow/N-BEATS`（窗口 2） |
-| `SalesforceResearch/GIFT-Eval` | 已修正并收录 | `SalesforceAIResearch/gift-eval`（窗口 2） |
-| `awslabs/deepar` | 合并至已有条目 | 官方实现在 `awslabs/gluonts` 内，不单列（窗口 2） |
-| `yitschn/nettransformer` | 剔除关闭 | 核心 API 404，搜索仅无关项目（窗口 2） |
-| `Nixtla/time-fm` | 剔除关闭 | 核心 API 404，`Nixtla/timefm` 亦 404（窗口 2） |
-| `blue-yeti/proft` | 剔除关闭 | 核心 API 404，搜索仅 ProFTPD 等 FTP 项目（窗口 2） |
-
 ## 探索备忘
 
 - **时序 × 多方博弈信息建模方向**：关注「时间序列基础模型是否可结合到博弈分析中，根据博弈多方/双方的动态活动信息建模」，列为后续长期研究与工具演化备忘方向。
-
-## 核验说明
-
-- 全表累计：**18 条已核验收录 · 0 条待核验 · 0 重复 URL**（批次 1 收录 13 条 + 窗口 2 补采收录 5 条；其中 `FEDformer`、`Crossformer`、`N-BEATS` 因近两年无新 push 按规则标注 `**[Archived]**`，作为论文官方历史重要实现保留）。
-- 2026-12-03 巡检轮（负责人脚本化实测，GitHub 核心 API 匿名直测 18/18 返回 200）：无死链、无重命名、无许可变更；星标与 push 日期已刷新至本轮实测值。`FEDformer`/`Crossformer`/`N-BEATS` 的 GitHub 官方 `archived` 布尔位现为 false，但三者最近 push 仍早于 2024-11-29，按本清单首行口径（push>2 年标 `[Archived]`）维持标注；audit JSON 的 `archived` 字段记录的是本清单口径而非 GitHub 布尔位，两者语义已在 audit `patrol_20261203.archive_semantics_note` 区分。
-- Hugging Face 条目 `google/timesfm-3.0-pytorch`：本执行主机直连 huggingface.co 遭 DNS 污染超时（非 4xx，不判死）；经 hf-mirror.com 镜像 API 实测存在（public，time-series-forecasting，downloads 324815，license:other），快照存巡检证据目录。
-- 所有收录条目的 GitHub REST API 实测元数据、双通道交叉比对与裁定记录见 [`data/catalog-audit.json`](data/catalog-audit.json)。
